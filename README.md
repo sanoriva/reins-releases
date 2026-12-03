@@ -46,6 +46,7 @@ Your website can offer its content and actions to the user's AI. You only need o
 | ------- | --- |
 | [`@reins-ai/web`](https://www.npmjs.com/package/@reins-ai/web) | Any website: plain JavaScript, React, Vue… |
 | [`@reins-ai/angular`](https://www.npmjs.com/package/@reins-ai/angular) | Angular 21 (it brings `@reins-ai/web`) |
+| [`@reins-ai/contract`](https://www.npmjs.com/package/@reins-ai/contract) | The protocol between your website and Reins. `@reins-ai/web` brings it: you do not install it yourself |
 
 Guide: **https://developers.sanoriva.com/reins**
 
