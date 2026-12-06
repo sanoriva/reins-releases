@@ -35,7 +35,7 @@ sha256sum -c SHA256SUMS.txt --ignore-missing
 
 ## Chrome extension
 
-[Reins AI for Chrome](https://chromewebstore.google.com/detail/reins/cmeggfhbgcdjhlglchfbljiddgpooklc) lets your AI read
+The [Reins AI extension](https://chromewebstore.google.com/detail/reins/cmeggfhbgcdjhlglchfbljiddgpooklc) for Chrome lets your AI read
 and use the websites you allow in Reins AI, even those that were not made for it, and handle your tabs.
 
 ## For developers: connect your website
